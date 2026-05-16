@@ -1,0 +1,53 @@
+{
+  "records": [
+    {
+      "source_object_type": "ad_insight",
+      "source_record_id": "2381:2026-05-12",
+      "payload": {
+        "campaign_id": "2381",
+        "campaign_name": "Summer_UGC_7 Prospecting",
+        "date_start": "2026-05-12",
+        "date_stop": "2026-05-12",
+        "spend": "18200",
+        "impressions": "42000",
+        "clicks": "610",
+        "actions": [{"action_type": "purchase", "value": "8"}],
+        "action_values": [{"action_type": "purchase", "value": "10920"}],
+        "purchase_roas": [{"action_type": "purchase", "value": "0.6"}]
+      }
+    },
+    {
+      "source_object_type": "ad_insight",
+      "source_record_id": "2382:2026-05-12",
+      "payload": {
+        "campaign_id": "2382",
+        "campaign_name": "Retargeting Winners",
+        "date_start": "2026-05-12",
+        "date_stop": "2026-05-12",
+        "spend": "7200",
+        "impressions": "18000",
+        "clicks": "420",
+        "actions": [{"action_type": "purchase", "value": "22"}],
+        "action_values": [{"action_type": "purchase", "value": "42000"}],
+        "purchase_roas": [{"action_type": "purchase", "value": "5.83"}]
+      }
+    },
+    {
+      "source_object_type": "ad_insight",
+      "source_record_id": "2383:2026-05-13",
+      "payload": {
+        "campaign_id": "2383",
+        "campaign_name": "Broad Prospecting Scale",
+        "date_start": "2026-05-13",
+        "date_stop": "2026-05-13",
+        "spend": "14800",
+        "impressions": "52000",
+        "clicks": "580",
+        "actions": [{"action_type": "purchase", "value": "7"}],
+        "action_values": [{"action_type": "purchase", "value": "11800"}],
+        "purchase_roas": [{"action_type": "purchase", "value": "0.8"}]
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,85 @@
+{
+  "records": [
+    {
+      "source_object_type": "order",
+      "source_record_id": "gid://shopify/Order/1001",
+      "payload": {
+        "id": "gid://shopify/Order/1001",
+        "name": "#1001",
+        "createdAt": "2026-04-30T10:00:00Z",
+        "updatedAt": "2026-04-30T10:05:00Z",
+        "email": "a@example.com",
+        "currentTotalPriceSet": {"shopMoney": {"amount": "5200", "currencyCode": "INR"}},
+        "netPaymentSet": {"shopMoney": {"amount": "5200", "currencyCode": "INR"}},
+        "customer": {"id": "gid://shopify/Customer/1", "displayName": "Asha Rao", "email": "a@example.com", "createdAt": "2026-04-01T08:00:00Z"},
+        "lineItems": {"edges": [{"node": {"id": "li-1001", "title": "Urban Hoodie", "sku": "URBAN-HOODIE", "quantity": 1, "originalUnitPriceSet": {"shopMoney": {"amount": "5200", "currencyCode": "INR"}}}}]},
+        "refunds": []
+      }
+    },
+    {
+      "source_object_type": "order",
+      "source_record_id": "gid://shopify/Order/1002",
+      "payload": {
+        "id": "gid://shopify/Order/1002",
+        "name": "#1002",
+        "createdAt": "2026-05-01T10:00:00Z",
+        "updatedAt": "2026-05-01T10:05:00Z",
+        "email": "b@example.com",
+        "currentTotalPriceSet": {"shopMoney": {"amount": "4800", "currencyCode": "INR"}},
+        "netPaymentSet": {"shopMoney": {"amount": "4800", "currencyCode": "INR"}},
+        "customer": {"id": "gid://shopify/Customer/2", "displayName": "Ben Thomas", "email": "b@example.com", "createdAt": "2026-04-02T08:00:00Z"},
+        "lineItems": {"edges": [{"node": {"id": "li-1002", "title": "Urban Hoodie", "sku": "URBAN-HOODIE", "quantity": 1, "originalUnitPriceSet": {"shopMoney": {"amount": "4800", "currencyCode": "INR"}}}}]},
+        "refunds": [{"id": "gid://shopify/Refund/2001", "createdAt": "2026-05-02T11:00:00Z", "note": "Customer says hoodie runs small", "totalRefundedSet": {"shopMoney": {"amount": "4800", "currencyCode": "INR"}}, "refundLineItems": {"edges": [{"node": {"lineItem": {"id": "li-1002", "title": "Urban Hoodie", "sku": "URBAN-HOODIE"}, "quantity": 1, "subtotalSet": {"shopMoney": {"amount": "4800", "currencyCode": "INR"}}}}]}}]
+      }
+    },
+    {
+      "source_object_type": "order",
+      "source_record_id": "gid://shopify/Order/1003",
+      "payload": {
+        "id": "gid://shopify/Order/1003",
+        "name": "#1003",
+        "createdAt": "2026-05-08T09:00:00Z",
+        "updatedAt": "2026-05-08T09:05:00Z",
+        "email": "c@example.com",
+        "currentTotalPriceSet": {"shopMoney": {"amount": "3300", "currencyCode": "INR"}},
+        "netPaymentSet": {"shopMoney": {"amount": "3300", "currencyCode": "INR"}},
+        "customer": {"id": "gid://shopify/Customer/3", "displayName": "Cara Singh", "email": "c@example.com", "createdAt": "2026-05-08T08:00:00Z"},
+        "lineItems": {"edges": [{"node": {"id": "li-1003", "title": "Urban Hoodie", "sku": "URBAN-HOODIE", "quantity": 1, "originalUnitPriceSet": {"shopMoney": {"amount": "3300", "currencyCode": "INR"}}}}]},
+        "refunds": [{"id": "gid://shopify/Refund/2002", "createdAt": "2026-05-12T12:00:00Z", "note": "Wrong sizing, wants refund", "totalRefundedSet": {"shopMoney": {"amount": "3300", "currencyCode": "INR"}}, "refundLineItems": {"edges": [{"node": {"lineItem": {"id": "li-1003", "title": "Urban Hoodie", "sku": "URBAN-HOODIE"}, "quantity": 1, "subtotalSet": {"shopMoney": {"amount": "3300", "currencyCode": "INR"}}}}]}}]
+      }
+    },
+    {
+      "source_object_type": "order",
+      "source_record_id": "gid://shopify/Order/1004",
+      "payload": {
+        "id": "gid://shopify/Order/1004",
+        "name": "#1004",
+        "createdAt": "2026-05-10T09:00:00Z",
+        "updatedAt": "2026-05-10T09:05:00Z",
+        "email": "d@example.com",
+        "currentTotalPriceSet": {"shopMoney": {"amount": "2900", "currencyCode": "INR"}},
+        "netPaymentSet": {"shopMoney": {"amount": "2900", "currencyCode": "INR"}},
+        "customer": {"id": "gid://shopify/Customer/4", "displayName": "Dev Mehta", "email": "d@example.com", "createdAt": "2026-05-10T08:00:00Z"},
+        "lineItems": {"edges": [{"node": {"id": "li-1004", "title": "Urban Hoodie", "sku": "URBAN-HOODIE", "quantity": 1, "originalUnitPriceSet": {"shopMoney": {"amount": "2900", "currencyCode": "INR"}}}}]},
+        "refunds": [{"id": "gid://shopify/Refund/2003", "createdAt": "2026-05-13T08:30:00Z", "note": "Hoodie too small", "totalRefundedSet": {"shopMoney": {"amount": "2900", "currencyCode": "INR"}}, "refundLineItems": {"edges": [{"node": {"lineItem": {"id": "li-1004", "title": "Urban Hoodie", "sku": "URBAN-HOODIE"}, "quantity": 1, "subtotalSet": {"shopMoney": {"amount": "2900", "currencyCode": "INR"}}}}]}}]
+      }
+    },
+    {
+      "source_object_type": "order",
+      "source_record_id": "gid://shopify/Order/1005",
+      "payload": {
+        "id": "gid://shopify/Order/1005",
+        "name": "#1005",
+        "createdAt": "2026-05-13T15:00:00Z",
+        "updatedAt": "2026-05-13T15:05:00Z",
+        "email": "e@example.com",
+        "currentTotalPriceSet": {"shopMoney": {"amount": "3100", "currencyCode": "INR"}},
+        "netPaymentSet": {"shopMoney": {"amount": "3100", "currencyCode": "INR"}},
+        "customer": {"id": "gid://shopify/Customer/5", "displayName": "Esha Khan", "email": "e@example.com", "createdAt": "2026-05-13T14:00:00Z"},
+        "lineItems": {"edges": [{"node": {"id": "li-1005", "title": "Everyday Tee", "sku": "EVERYDAY-TEE", "quantity": 1, "originalUnitPriceSet": {"shopMoney": {"amount": "3100", "currencyCode": "INR"}}}}]},
+        "refunds": []
+      }
+    }
+  ]
+}
+
